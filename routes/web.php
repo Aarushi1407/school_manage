@@ -28,7 +28,6 @@ Route::get('viewvideo/stream/{id}/{token}', 'Admin\ApiController@strem_video')->
 Route::get('/pdf/proxy/{enc}', 'Admin\ApiController@show')
     ->name('pdf.proxy');
 
-Route::get('/school/{code}', 'Admin\ApiController@get_school_code')->name('get.school.code');
 
 
 

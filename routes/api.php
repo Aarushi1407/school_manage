@@ -17,6 +17,13 @@ use Illuminate\Http\Request;
 //     return $request->user();
     
 // });
-Route::get('getvideo', 'ApiController@getvideo')->name('admin.api.getvideo');
+
+// Route::get('getvideo', 'ApiController@getvideo')->name('admin.api.getvideo');
+
+
+// API for Student Mobile App --------------------------------------
+Route::get('/vscd/{code}', 'Api\StuAppApiController@verify_school_code')->name('verify.school.code');
+
+// -----------------------------------------------------------------
 
  

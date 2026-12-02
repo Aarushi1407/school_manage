@@ -37,6 +37,7 @@ class RouteServiceProvider extends ServiceProvider
     {
         $this->mapWebRoutes();
         $this->mapAdminRoutes();
+        $this->mapStuAPIRoutes();
         
 
         //
@@ -61,6 +62,15 @@ class RouteServiceProvider extends ServiceProvider
              ->prefix('admin')
              ->namespace('App\Http\Controllers\Admin')             
              ->group(base_path('routes/admin.php'));
+    }
+    
+    
+    protected function mapStuAPIRoutes()
+    {
+        Route::middleware('web')
+             ->prefix('api')
+             ->namespace('App\Http\Controllers\Api')             
+             ->group(base_path('routes/api.php'));
     }
     
 
