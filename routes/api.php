@@ -22,7 +22,7 @@ use Illuminate\Http\Request;
 
 
 // API for Student Mobile App --------------------------------------
-Route::get('/vscd/{code}', 'Api\StuAppApiController@verify_school_code')->name('verify.school.code');
+Route::get('/vscd/{code}', 'StuAppApiController@verify_school_code')->name('verify.school.code');
 
 // -----------------------------------------------------------------
 
